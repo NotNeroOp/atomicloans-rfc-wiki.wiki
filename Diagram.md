@@ -1,0 +1,1 @@
+![Atomic Loans Technical Diagram](https://github.com/AtomicLoans/atomicloans-rfc/blob/master/Atomic%20Loans%20construction%20user%20flow%20(local).png?raw=true)
